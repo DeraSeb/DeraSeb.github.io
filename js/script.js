@@ -3,7 +3,7 @@ const slides = [
     { img: "img/image3.jpg"},
     { img: "img/image2.jpg"},
     { img: "img/image1.jpg"},
-    { img: "img/image.jpg"},
+    { img: "img/paris.jpg"},
     { img: "img/image5.jpg"}
 ];
 
