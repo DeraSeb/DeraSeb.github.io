@@ -1,10 +1,9 @@
 const slides = [
+    { img: "img/1image.jpg"},
+    { img: "img/2image.jpg"},
+    { img: "img/3image.jpg"},
     { img: "img/image4.jpg"},
-    { img: "img/image3.jpg"},
-    { img: "img/image2.jpg"},
-    { img: "img/image1.jpg"},
-    { img: "img/paris.jpg"},
-    { img: "img/image5.jpg"}
+    { img: "img/5image.jpg"},
 ];
 
 let index = 0;
